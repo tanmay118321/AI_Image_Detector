@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/splash_gradient">
+
+    <!-- Center Scanner -->
+    <RelativeLayout
+        android:id="@+id/scannerContainer"
+        android:layout_width="220dp"
+        android:layout_height="220dp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="180dp">
+
+        <!-- Outer Glow Ring -->
+        <View
+            android:layout_width="220dp"
+            android:layout_height="220dp"
+            android:background="@drawable/circle_glow" />
+
+        <!-- Inner Circle -->
+        <View
+            android:layout_width="150dp"
+            android:layout_height="150dp"
+            android:layout_centerInParent="true"
+            android:background="@drawable/circle_inner" />
+
+        <!-- Scan Focus Icon -->
+        <ImageView
+            android:layout_width="46dp"
+            android:layout_height="46dp"
+            android:layout_centerInParent="true"
+            android:src="@drawable/ic_scan"
+            app:tint="#FFFFFF" />
+
+        <!-- Small Orbit Dot -->
+        <View
+            android:layout_width="14dp"
+            android:layout_height="14dp"
+            android:layout_marginEnd="60dp"
+            android:layout_alignParentEnd="true"
+            android:layout_marginTop="205dp"
+            android:background="@drawable/orbit_dot" />
+        <View
+            android:layout_width="14dp"
+            android:layout_height="14dp"
+            android:layout_marginEnd="70dp"
+            android:layout_alignParentEnd="true"
+            android:layout_marginTop="35dp"
+            android:background="@drawable/orbit_dot" />
+    </RelativeLayout>
+
+    <!-- App Title -->
+    <TextView
+        android:id="@+id/appTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/scannerContainer"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="28dp"
+        android:text="AI IMAGE DETECTOR"
+        android:textSize="22sp"
+        android:letterSpacing="0.25"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold" />
+
+    <!-- Subtitle -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/appTitle"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="10dp"
+        android:text="ACADEMIC GRADE DETECTION"
+        android:textSize="12sp"
+        android:letterSpacing="0.2"
+        android:textColor="#4DA3FF" />
+
+    <!-- Progress Bar -->
+    <ProgressBar
+        android:id="@+id/progressBar"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="220dp"
+        android:layout_height="10dp"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="90dp"
+        android:indeterminate="true"
+        android:progressDrawable="@drawable/splash_progress" />
+
+    <!-- Loading Text -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/progressBar"
+        android:layout_centerHorizontal="true"
+        android:text="INITIALIZING SYSTEM"
+        android:textSize="11sp"
+        android:layout_marginTop="-80dp"
+        android:letterSpacing="0.15"
+        android:textColor="#6B7280" />
+
+</RelativeLayout>
